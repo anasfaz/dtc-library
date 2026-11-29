@@ -1815,5 +1815,30 @@
    "events",
    "no cart"
   ]
+ },
+ "isharya": {
+  "name": "Isharya",
+  "url": "https://isharya.com/",
+  "country": "India",
+  "region": "India",
+  "category": "Fashion jewellery (gold-plated / demi-fine)",
+  "agency": "ControlF5",
+  "agency_source": "https://www.controlf5.in/portfolio/",
+  "platform": "Shopify",
+  "added": "2026-11-29",
+  "why": "Indian demi-fine / fashion jewellery brand (Reliable Fashions India Pvt Ltd): gold-plated, polki, kundan and enamel pieces at about ₹2,000–17,000, sold in INR on Shopify (Impulse theme, Shopify checkout). Listed on the ControlF5 Our Work page as 'Isharya – Shopify Plus | Priority Support | Custom Theme Development | UI/UX Design', linking to isharya.com. Worth studying for a very complete home page: campaign slideshow, round category icons, Bestsellers, tabbed collection row (Essentials / Iconic / Heritage), 'Stylists Picks' shoppable reels, Shop the Look hotspots, What's New, Shop by Occasion, Instagram strip, blog posts and a 'Most searched' keyword block on every page. The PDP has a WELCOME10 first-order pill inside the buy box, a 2×2 trust grid and Description / Care / Shipping accordions. Collection pages have Add to cart on every card and a filter drawer with discount and price facets. For the guppy store: shop-by-goal tiles, tabs for Beginner / Show / Rare lines, short tank videos with a product tag, a first-order code next to Add to cart, a 'Most searched strains' link block, and a care accordion with water parameters.",
+  "tags": [
+   "jewellery",
+   "india",
+   "gold plated",
+   "polki",
+   "fashion jewellery",
+   "shopify plus",
+   "controlf5",
+   "shoppable video",
+   "shop the look",
+   "collection tabs",
+   "popular searches"
+  ]
  }
 }

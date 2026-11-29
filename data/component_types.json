@@ -716,5 +716,95 @@
    "map"
   ],
   "note": "A page listing upcoming exhibitions or pop-ups with date, city, venue, map link, timings and an Add to my Calendar link, turning offline presence into trust and footfall."
+ },
+ "new-arrivals": {
+  "label": "New arrivals carousel",
+  "short": "New arrivals",
+  "group": "home",
+  "order": 8.3,
+  "tags": [
+   "new in",
+   "new arrivals",
+   "what's new",
+   "new launch",
+   "carousel",
+   "freshness"
+  ],
+  "note": "A 'What's new' row of the latest launches with New Launch badges and a View all link gives repeat visitors a reason to come back and shows the brand is active."
+ },
+ "collection-tabs": {
+  "label": "Tabbed collection carousel",
+  "short": "Collection tabs",
+  "group": "home",
+  "order": 8.7,
+  "tags": [
+   "tabs",
+   "collections",
+   "carousel",
+   "product row",
+   "switcher",
+   "sale price"
+  ],
+  "note": "One product row with tabs that swap the collection in place (e.g. Essentials / Iconic / Heritage), so several lines are browsable without scrolling past three separate carousels."
+ },
+ "instagram-feed": {
+  "label": "Instagram / UGC feed",
+  "short": "Instagram feed",
+  "group": "home",
+  "order": 24,
+  "tags": [
+   "instagram",
+   "ugc",
+   "social",
+   "feed",
+   "community",
+   "social proof"
+  ],
+  "note": "A strip of recent Instagram posts (campaigns, celebrities, styling) shows real-world use and a living brand, and moves shoppers to follow."
+ },
+ "blog-posts": {
+  "label": "Blog / journal posts",
+  "short": "Blog posts",
+  "group": "home",
+  "order": 24.5,
+  "tags": [
+   "blog",
+   "journal",
+   "content",
+   "seo",
+   "guides",
+   "articles"
+  ],
+  "note": "Latest articles on the home page (date, title, Read more) feed SEO and give undecided shoppers styling or buying advice before they buy."
+ },
+ "popular-searches": {
+  "label": "Most searched / popular search links",
+  "short": "Popular searches",
+  "group": "home",
+  "order": 28.5,
+  "tags": [
+   "most searched",
+   "popular searches",
+   "seo links",
+   "internal links",
+   "keywords",
+   "footer"
+  ],
+  "note": "A block of keyword links above the footer (e.g. 'Stud earrings | Hoop earrings | Choker necklaces') shortcuts shoppers to common intents and builds internal links for SEO."
+ },
+ "filters": {
+  "label": "Collection filters drawer",
+  "short": "Filters",
+  "group": "collection",
+  "order": 14.5,
+  "tags": [
+   "filters",
+   "facets",
+   "price slider",
+   "discount filter",
+   "sort",
+   "plp"
+  ],
+  "note": "The filter panel on a collection page: facets with counts, price range slider and a 'View N products' button let shoppers narrow a big catalogue quickly."
  }
 }
