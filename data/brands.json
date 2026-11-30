@@ -1840,5 +1840,17 @@
    "collection tabs",
    "popular searches"
   ]
+ },
+ "b3-books": {
+  "name": "B3 Books",
+  "url": "https://b3books.in/",
+  "country": "India",
+  "region": "India",
+  "category": "Books / exam prep, school books & stationery",
+  "agency": "ControlF5",
+  "agency_source": "https://www.controlf5.in/portfolio/",
+  "platform": "Shopify Plus",
+  "added": "2026-11-30",
+  "why": "Indore-based online bookstore (5,000+ products: MPPSC/UPSC exam prep, school and college books, novels, stationery, gifts) on a custom Shopify Plus build of the Horizon theme. ControlF5 portfolio tile: 'B3 Books - Shopify Plus | Priority Support | Custom Theme Development | Store Build'. Marketplace-style conversion stack: delivery-ETA in the header, coupon + free-gift bar, quick ADD on every card, Judge.me reviews, partial COD - very relevant for a large guppy catalogue with many strains."
  }
 }

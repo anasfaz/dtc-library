@@ -806,5 +806,67 @@
    "plp"
   ],
   "note": "The filter panel on a collection page: facets with counts, price range slider and a 'View N products' button let shoppers narrow a big catalogue quickly."
+ },
+ "promo-strip": {
+  "label": "Coupon + free-gift promo strip",
+  "short": "Promo strip",
+  "group": "home",
+  "order": 7.2,
+  "tags": [
+   "promo",
+   "coupon",
+   "free gift",
+   "offer bar",
+   "discount code",
+   "threshold",
+   "strip"
+  ],
+  "note": "A slim strip under the hero (and repeated on product and collection pages) that states the coupon code, the order value it unlocks and the free gifts on offer, with tiny product thumbnails of the gifts, so the basket goal is visible on every page."
+ },
+ "shop-by-brand": {
+  "label": "Shop by brand / publisher logos",
+  "short": "Shop by brand",
+  "group": "home",
+  "order": 7.8,
+  "tags": [
+   "brands",
+   "publishers",
+   "logos",
+   "shop by brand",
+   "makers",
+   "authority"
+  ],
+  "note": "A row of round logo cards for the brands or makers stocked, each with a 'Shop books' style link: shoppers who trust a maker jump straight to that line, and the logos lend authority to a multi-brand store."
+ },
+ "category-chips": {
+  "label": "Category chips with item counts",
+  "short": "Category chips",
+  "group": "home",
+  "order": 7.3,
+  "tags": [
+   "chips",
+   "categories",
+   "counts",
+   "shop by",
+   "quick links",
+   "grid"
+  ],
+  "note": "Compact icon + name + item-count chips (e.g. 'MPPSC 313 books') in a grid: very dense navigation that shows how deep each category is and gets shoppers into the right shelf in one tap."
+ },
+ "partial-cod": {
+  "label": "Partial COD / pay-later option at checkout",
+  "short": "Partial COD",
+  "group": "checkout",
+  "order": 27.8,
+  "tags": [
+   "cod",
+   "partial cod",
+   "advance payment",
+   "pay on delivery",
+   "rto",
+   "checkout",
+   "payment option"
+  ],
+  "note": "Before checkout a sheet asks 'Pay 100% now' or 'Pay 30% now, rest on delivery'. Buyers who want COD still commit money up front, which cuts fake orders and return-to-origin losses while keeping COD-minded shoppers."
  }
 }

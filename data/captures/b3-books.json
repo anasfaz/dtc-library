@@ -1,0 +1,132 @@
+{
+ "audience-landing": [
+  "desktop",
+  "mobile"
+ ],
+ "bestsellers": [
+  "desktop",
+  "mobile"
+ ],
+ "bundle-builder": [
+  "desktop",
+  "mobile"
+ ],
+ "cart-drawer": [
+  "desktop",
+  "mobile"
+ ],
+ "cart-page": [
+  "desktop",
+  "mobile"
+ ],
+ "cart-upsell": [
+  "desktop",
+  "mobile"
+ ],
+ "category-chips": [
+  "desktop",
+  "mobile"
+ ],
+ "category-tiles": [
+  "desktop",
+  "mobile"
+ ],
+ "checkout": [
+  "desktop",
+  "mobile"
+ ],
+ "collection": [
+  "desktop",
+  "mobile"
+ ],
+ "collection-slider": [
+  "desktop",
+  "mobile"
+ ],
+ "collection-tabs": [
+  "desktop",
+  "mobile"
+ ],
+ "cross-sell": [
+  "desktop",
+  "mobile"
+ ],
+ "filters": [
+  "desktop",
+  "mobile"
+ ],
+ "footer": [
+  "desktop",
+  "mobile"
+ ],
+ "free-gift": [
+  "desktop",
+  "mobile"
+ ],
+ "header": [
+  "desktop",
+  "mobile"
+ ],
+ "hero": [
+  "desktop",
+  "mobile"
+ ],
+ "mobile-nav": [
+  "mobile"
+ ],
+ "new-arrivals": [
+  "desktop",
+  "mobile"
+ ],
+ "offer-cards": [
+  "desktop",
+  "mobile"
+ ],
+ "partial-cod": [
+  "desktop",
+  "mobile"
+ ],
+ "pdp": [
+  "desktop",
+  "mobile"
+ ],
+ "pdp-details": [
+  "desktop",
+  "mobile"
+ ],
+ "product-card": [
+  "desktop",
+  "mobile"
+ ],
+ "promo-strip": [
+  "desktop",
+  "mobile"
+ ],
+ "reviews": [
+  "desktop",
+  "mobile"
+ ],
+ "search": [
+  "desktop",
+  "mobile"
+ ],
+ "search-results": [
+  "desktop",
+  "mobile"
+ ],
+ "section": [
+  "desktop",
+  "mobile"
+ ],
+ "shop-by-brand": [
+  "desktop",
+  "mobile"
+ ],
+ "trust-bar": [
+  "desktop",
+  "mobile"
+ ],
+ "_collection": "https://b3books.in/collections/best-seller",
+ "_pdp": "https://b3books.in/products/parikshadham-madhya-pradesh-paridrishyam-mpgk-2026-hindi-medium",
+ "_note": "capture.py run first; most shots redone by hand with Playwright (/tmp/st) on 2026-11-30 - this list reflects the final files."
+}
