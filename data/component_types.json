@@ -868,5 +868,21 @@
    "payment option"
   ],
   "note": "Before checkout a sheet asks 'Pay 100% now' or 'Pay 30% now, rest on delivery'. Buyers who want COD still commit money up front, which cuts fake orders and return-to-origin losses while keeping COD-minded shoppers."
+ },
+ "size-guide": {
+  "label": "Size guide / size chart popup",
+  "short": "Size guide",
+  "group": "product",
+  "order": 17.2,
+  "tags": [
+   "size chart",
+   "size guide",
+   "measurements",
+   "fit",
+   "popup",
+   "modal",
+   "sizing"
+  ],
+  "note": "A 'Size Chart' button right above the size chips opens a modal with a measured chart (bust / waist / hips per size). Buyers check fit without leaving the page, which cuts hesitation and returns. Guppy store: a 'Size & age guide' popup showing body length in cm by age (juvenile / sub-adult / adult) and what 'pair' or 'trio' means."
  }
 }

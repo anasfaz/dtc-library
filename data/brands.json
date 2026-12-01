@@ -1852,5 +1852,29 @@
   "platform": "Shopify Plus",
   "added": "2026-11-30",
   "why": "Indore-based online bookstore (5,000+ products: MPPSC/UPSC exam prep, school and college books, novels, stationery, gifts) on a custom Shopify Plus build of the Horizon theme. ControlF5 portfolio tile: 'B3 Books - Shopify Plus | Priority Support | Custom Theme Development | Store Build'. Marketplace-style conversion stack: delivery-ETA in the header, coupon + free-gift bar, quick ADD on every card, Judge.me reviews, partial COD - very relevant for a large guppy catalogue with many strains."
+ },
+ "erum-dw": {
+  "name": "Erum DW Pret",
+  "url": "https://label-erumdw.com/",
+  "country": "India",
+  "region": "India",
+  "category": "Fashion / women's pret, co-ords, dresses & ethnic wear",
+  "agency": "ControlF5",
+  "agency_source": "https://www.controlf5.in/portfolio/",
+  "platform": "Shopify",
+  "added": "2026-12-01",
+  "why": "Indian women's pret label (dresses, co-ords, kurtis, lehengas, couple and family matching sets; 300+ products, sizes XXS-8XL, INR) on a customised Dawn 9 theme. ControlF5 portfolio tile: 'Erum Dw - Custom Theme Development | Shopify | Optimisation' linking to label-erumdw.com. Conversion stack: honest delivery-timeline announcement bar, shoppable 'Top Picks' video reels with price + Shop now, AirReviews photo review wall on the home page, 5.0/23-review blocks on PDPs, a Size Chart popup next to the size chips, Razorpay Magic 'Buy Now' with UPI icons under Add to cart, and a COD / custom-made / handmade trust row. Good model for a small guppy breeder: video-first product discovery, a size/age guide popup and a photo-review wall from real buyers.",
+  "tags": [
+   "fashion",
+   "womenswear",
+   "pret",
+   "co-ords",
+   "dresses",
+   "shoppable video",
+   "photo reviews",
+   "size chart",
+   "razorpay magic",
+   "controlf5"
+  ]
  }
 }
