@@ -884,5 +884,51 @@
    "sizing"
   ],
   "note": "A 'Size Chart' button right above the size chips opens a modal with a measured chart (bust / waist / hips per size). Buyers check fit without leaving the page, which cuts hesitation and returns. Guppy store: a 'Size & age guide' popup showing body length in cm by age (juvenile / sub-adult / adult) and what 'pair' or 'trio' means."
+ },
+ "shop-by-room": {
+  "label": "Shop by room",
+  "short": "Shop by room",
+  "group": "home",
+  "order": 7.6,
+  "tags": [
+   "rooms",
+   "living room",
+   "bedroom",
+   "dining",
+   "kitchen",
+   "navigation",
+   "lifestyle"
+  ],
+  "note": "A list of rooms (Living room / Bedroom / Dining / Kitchen / Kids room) where hovering a name swaps the lifestyle photo beside it. Shoppers who think in spaces, not product types, find the right edit in one click."
+ },
+ "price-edit": {
+  "label": "Shop under a price (price-point edit)",
+  "short": "Under ₹X edit",
+  "group": "home",
+  "order": 8.6,
+  "tags": [
+   "under price",
+   "budget",
+   "gifting",
+   "price point",
+   "carousel",
+   "edit"
+  ],
+  "note": "A carousel titled with a price cap ('Style Your Home Under ₹1499'). It answers 'what can I get for my budget' and works well for gifting and add-on buys."
+ },
+ "benefits": {
+  "label": "Product benefits / feature callouts",
+  "short": "Benefits",
+  "group": "product",
+  "order": 21.3,
+  "tags": [
+   "benefits",
+   "features",
+   "icons",
+   "why buy",
+   "usp",
+   "lifestyle image"
+  ],
+  "note": "A lifestyle photo next to 3–4 icon + headline + one-line benefits (what problem each feature solves). It turns specs into reasons to buy right before the reviews."
  }
 }

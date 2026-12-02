@@ -1,0 +1,148 @@
+{
+ "a-plus-content": [
+  "desktop",
+  "mobile"
+ ],
+ "announcement-bar": [
+  "desktop",
+  "mobile"
+ ],
+ "benefits": [
+  "desktop",
+  "mobile"
+ ],
+ "buying-guides": [
+  "desktop",
+  "mobile"
+ ],
+ "cart-drawer": [
+  "desktop",
+  "mobile"
+ ],
+ "cart-page": [
+  "desktop",
+  "mobile"
+ ],
+ "category-tiles": [
+  "desktop",
+  "mobile"
+ ],
+ "checkout": [
+  "desktop",
+  "mobile"
+ ],
+ "collection": [
+  "desktop",
+  "mobile"
+ ],
+ "collection-slider": [
+  "desktop",
+  "mobile"
+ ],
+ "collection-tabs": [
+  "desktop",
+  "mobile"
+ ],
+ "cross-sell": [
+  "desktop",
+  "mobile"
+ ],
+ "delivery-check": [
+  "desktop",
+  "mobile"
+ ],
+ "filters": [
+  "desktop",
+  "mobile"
+ ],
+ "footer": [
+  "desktop",
+  "mobile"
+ ],
+ "header": [
+  "desktop",
+  "mobile"
+ ],
+ "hero": [
+  "desktop",
+  "mobile"
+ ],
+ "mega-menu": [
+  "desktop"
+ ],
+ "mobile-nav": [
+  "mobile"
+ ],
+ "newsletter": [
+  "desktop",
+  "mobile"
+ ],
+ "offer-cards": [
+  "desktop",
+  "mobile"
+ ],
+ "pdp": [
+  "desktop",
+  "mobile"
+ ],
+ "pdp-details": [
+  "desktop",
+  "mobile"
+ ],
+ "price-edit": [
+  "desktop",
+  "mobile"
+ ],
+ "product-card": [
+  "desktop",
+  "mobile"
+ ],
+ "promo-strip": [
+  "desktop",
+  "mobile"
+ ],
+ "quiz": [
+  "desktop",
+  "mobile"
+ ],
+ "reviews": [
+  "desktop",
+  "mobile"
+ ],
+ "search": [
+  "desktop",
+  "mobile"
+ ],
+ "search-results": [
+  "desktop",
+  "mobile"
+ ],
+ "shop-by-room": [
+  "desktop",
+  "mobile"
+ ],
+ "shoppable-video": [
+  "desktop",
+  "mobile"
+ ],
+ "sticky-atc": [
+  "desktop",
+  "mobile"
+ ],
+ "trust-badges": [
+  "desktop",
+  "mobile"
+ ],
+ "trust-bar": [
+  "desktop",
+  "mobile"
+ ],
+ "variant-selector": [
+  "desktop",
+  "mobile"
+ ],
+ "_home": "https://hokipo.in/",
+ "_collection": "https://hokipo.in/collections/sofa-cover",
+ "_pdp": "https://hokipo.in/products/elastic-stretchable-printed-140gsm-fully-covered-sofa-cover-feather-brown-floral",
+ "_method": "capture.py first run discarded; all shots redone with custom Playwright scripts (/tmp/hk)"
+}

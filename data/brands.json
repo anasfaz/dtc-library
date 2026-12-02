@@ -1876,5 +1876,28 @@
    "razorpay magic",
    "controlf5"
   ]
+ },
+ "hokipo": {
+  "name": "HOKIPO",
+  "url": "https://hokipo.in/",
+  "country": "India",
+  "region": "India",
+  "category": "Home furnishing / sofa covers & home décor",
+  "agency": "Emerge Digital",
+  "agency_source": "https://emergedigital.co/portfolio/ecommerce-website-revamp-for-a-home-furnishing-and-lifestyle-brand/",
+  "platform": "Shopify (Minimog theme)",
+  "added": "2026-12-02",
+  "why": "Indian home-furnishing D2C brand (\"Har Ghar ka Humsafar\", since 2014): 1000+ products, prices in INR, best known for sofa covers, plus cushions, bed linen, curtains, storage, kitchen & dining and mats. Emerge Digital's case study describes the Shopify revamp: guided home page (hero, offers, trust, categories, sofa discovery, bestsellers, social proof, buying guides) and sofa-cover discovery by sofa type, size and material. Stand-out pieces: a 'Find my cover' finder on the home page (pick sofa type icon + colour), Buy with Amazon delivery date on PDP and cart, PDP coupon card, sold-out sizes crossed out, Lai photo reviews, GoKwik checkout. Good model for a big catalogue that must be filtered by fit (tank size / strain) before price.",
+  "tags": [
+   "sofa covers",
+   "home decor",
+   "home furnishing",
+   "buy with amazon",
+   "gokwik",
+   "lai reviews",
+   "minimog",
+   "finder",
+   "emerge digital"
+  ]
  }
 }
