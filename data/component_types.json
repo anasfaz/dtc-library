@@ -930,5 +930,83 @@
    "lifestyle image"
   ],
   "note": "A lifestyle photo next to 3–4 icon + headline + one-line benefits (what problem each feature solves). It turns specs into reasons to buy right before the reviews."
+ },
+ "shop-by-occasion": {
+  "label": "Shop by occasion",
+  "short": "Shop by occasion",
+  "group": "home",
+  "order": 7.7,
+  "tags": [
+   "occasion",
+   "gifting",
+   "engagement",
+   "anniversary",
+   "celebration",
+   "navigation",
+   "tiles"
+  ],
+  "note": "Photo tiles named after the moment the buyer is shopping for (Celebration / Everyday Luxury / Engagement / Anniversary) instead of product types, so shoppers who know the reason but not the product still get to a short list in one tap."
+ },
+ "gift-guide": {
+  "label": "Gift guide (for her / for him)",
+  "short": "Gift guide",
+  "group": "home",
+  "order": 8.65,
+  "tags": [
+   "gifts",
+   "for her",
+   "for him",
+   "gifting",
+   "slider",
+   "recipient"
+  ],
+  "note": "Two side-by-side sliders split by recipient ('Gifts for her' / 'Gifts for him') with model shots, so a gift buyer starts from who it is for, not from a category."
+ },
+ "certificate": {
+  "label": "Certificate / authenticity proof",
+  "short": "Certificate",
+  "group": "product",
+  "order": 21.4,
+  "tags": [
+   "certificate",
+   "certified",
+   "authenticity",
+   "hallmark",
+   "lab report",
+   "proof",
+   "trust"
+  ],
+  "note": "Certification logos plus a 'Check Sample Certificate' link and a tolerance note in the buy box: the buyer can see the actual proof document before paying, which matters most for high-ticket or hard-to-judge products."
+ },
+ "unboxing": {
+  "label": "What's inside the package (unboxing)",
+  "short": "Unboxing",
+  "group": "product",
+  "order": 21.7,
+  "tags": [
+   "unboxing",
+   "packaging",
+   "what's in the box",
+   "gift box",
+   "certificate",
+   "care guide"
+  ],
+  "note": "A photo slider of the box and its contents (gift box, certificate card, care guide) with one line on what arrives. It sells the delivery experience and answers 'how will it arrive?' on the product page."
+ },
+ "process-steps": {
+  "label": "How it works / process steps",
+  "short": "Process steps",
+  "group": "home",
+  "order": 9.5,
+  "tags": [
+   "how it works",
+   "steps",
+   "process",
+   "bespoke",
+   "custom",
+   "timeline",
+   "consultation"
+  ],
+  "note": "A numbered step-by-step (01 Consultation → 05 Delivery), each with a photo and two lines, that makes a slow or custom order feel predictable and shows the quality checks before delivery."
  }
 }

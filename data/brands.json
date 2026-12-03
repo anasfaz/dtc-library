@@ -1899,5 +1899,29 @@
    "finder",
    "emerge digital"
   ]
+ },
+ "solea-jewels": {
+  "name": "Solea Jewels",
+  "url": "https://soleajewels.in/",
+  "country": "India",
+  "region": "India",
+  "category": "Jewellery / lab-grown diamond fine jewellery",
+  "agency": "Emerge Digital",
+  "agency_source": "https://emergedigital.co/portfolio/lab-grown-jewellery-brand-website/",
+  "platform": "Shopify (Minimog theme)",
+  "added": "2026-12-03",
+  "why": "Indian luxury jewellery D2C brand selling lab-grown diamond jewellery in BIS-hallmarked gold ('35+ Years Legacy'): rings, earrings, necklaces, bangles & bracelets, pendants, wedding & engagement and gifts; 2,500+ products, prices in INR (roughly ₹20k–₹2.6 lakh). Emerge Digital's case study (Shopify design + build) describes journeys by occasion, budget, collection and gifting, and trust factors (BIS hallmark, certified diamonds, 15-day returns, lifetime exchange, buyback) pushed up the page. Stand-out pieces: a full price breakup on every PDP (gold weight, diamond carats, making charges, GST, payment fee = total), diamond table, 'Check Sample Certificate', 'What's Inside The Package' unboxing slider, gift guide for her / for him, 'Gifts under 50K / 75K / 100K', shoppable lookbook, bespoke 5-step process page, Razorpay Shopify checkout. Good model for a high-trust, high-consideration product where the buyer needs proof before paying (for a guppy store: strain, age, size and live-arrival proof).",
+  "tags": [
+   "jewellery",
+   "lab-grown diamonds",
+   "fine jewellery",
+   "price breakup",
+   "certificate",
+   "gifting",
+   "bespoke",
+   "minimog",
+   "razorpay",
+   "emerge digital"
+  ]
  }
 }
