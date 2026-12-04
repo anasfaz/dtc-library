@@ -1008,5 +1008,50 @@
    "consultation"
   ],
   "note": "A numbered step-by-step (01 Consultation → 05 Delivery), each with a photo and two lines, that makes a slow or custom order feel predictable and shows the quality checks before delivery."
+ },
+ "mobile-tab-bar": {
+  "label": "Mobile bottom tab bar",
+  "short": "Bottom tab bar",
+  "group": "menu",
+  "order": 3.5,
+  "tags": [
+   "bottom bar",
+   "tab bar",
+   "app-like",
+   "mobile navigation",
+   "sticky",
+   "cart badge"
+  ],
+  "note": "An app-style bar fixed to the bottom of the phone screen (Home / Cart with count / Search / Account). Keeps cart and search one thumb-tap away on every page, which matters most for repeat buyers of consumables."
+ },
+ "ugc-submit": {
+  "label": "UGC / customer photo submission CTA",
+  "short": "UGC submit",
+  "group": "home",
+  "order": 10.7,
+  "tags": [
+   "ugc",
+   "user generated content",
+   "share your photo",
+   "community",
+   "reward",
+   "discount for photo"
+  ],
+  "note": "A home band asking customers to send a photo of their pet / product in use, with a small reward (e.g. 10% off code). It grows a library of real customer photos for social proof and gives past buyers a reason to come back."
+ },
+ "starter-kit": {
+  "label": "Starter kit / pre-built bundle PDP",
+  "short": "Starter kit",
+  "group": "product",
+  "order": 13.5,
+  "tags": [
+   "starter kit",
+   "bundle",
+   "trial pack",
+   "save %",
+   "first order",
+   "pre-built bundle"
+  ],
+  "note": "A ready-made bundle sold as one product (badge '10% OFF', strike-through price, its own reviews) that answers 'where do I start?' for first-time buyers and raises the first order value without a builder."
  }
 }

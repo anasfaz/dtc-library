@@ -1923,5 +1923,32 @@
    "razorpay",
    "emerge digital"
   ]
+ },
+ "aistra": {
+  "name": "Aistra",
+  "url": "https://myaistra.com/",
+  "country": "India",
+  "region": "India",
+  "category": "Pet food / vegan dog & cat food",
+  "agency": "Emerge Digital",
+  "agency_source": "https://emergedigital.co/portfolio/shopify-store-design-for-aistra-ui-ux-cro-mobile-first-approach/",
+  "platform": "Shopify (Minimog theme) + Razorpay Magic Checkout",
+  "added": "2026-12-04",
+  "why": "Indian D2C pet-food store ('India's trusted platform for 100% vegan pet food') selling plant-based dry food, wet food, treats and eco toys for cats and dogs: imported Benevo (UK) and Ami (Italy) ranges plus Aistra's own starter kits and starter pairs; ~41 products, prices in INR (roughly ₹391–₹9,800). Emerge Digital's case study covers the WooCommerce → Shopify migration, mobile-first UI/UX and CRO (pincode validation app, Razorpay + Magic Checkout, smart cart upsells; reports +38% mobile conversions); the footer also says 'Website developed by Emerge Digital'. Stand-out pieces for a live-animal / pet store: Subscribe & save every 2–12 weeks (5% off, payment link instead of auto-charge), a Feeding Guide tab with a weight → grams chart and a 14-day 'how to introduce' pie timeline, an FAQ that opens on 'How do I introduce a new food?' with a day-by-day switch plan, frequently-bought-together in the buy box, 'Goes well with your order. Add @ 10% off' upsell in the cart drawer and cart page, starter kits with a 'What's inside' contents breakdown, certification logos (Vegan Society, PETA), a 'Do you have a Veggie Pet?' photo-for-10%-off UGC block and a mobile bottom tab bar (Home / Cart / Search / Account). The closest thing in the library to Anas's own store: a pet-category Indian Shopify store where the buyer needs care instructions and reorders consumables.",
+  "tags": [
+   "pet",
+   "pet food",
+   "vegan",
+   "cats",
+   "dogs",
+   "subscribe & save",
+   "feeding guide",
+   "starter kit",
+   "cart upsell",
+   "ugc",
+   "minimog",
+   "razorpay magic checkout",
+   "emerge digital"
+  ]
  }
 }
