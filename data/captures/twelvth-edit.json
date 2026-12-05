@@ -1,0 +1,56 @@
+{
+ "hero": [
+  "desktop",
+  "mobile"
+ ],
+ "header": [
+  "desktop",
+  "mobile"
+ ],
+ "product-card": [
+  "desktop",
+  "mobile"
+ ],
+ "footer": [
+  "desktop",
+  "mobile"
+ ],
+ "search": [
+  "desktop",
+  "mobile"
+ ],
+ "search-results": [
+  "desktop",
+  "mobile"
+ ],
+ "_collection": "https://twelvthedit.com/collections/men-tops",
+ "collection": [
+  "desktop",
+  "mobile"
+ ],
+ "_pdp": "https://twelvthedit.com/products/leisure-club-pet-custom-hoodie-in-distressed-blue",
+ "pdp": [
+  "desktop",
+  "mobile"
+ ],
+ "variant-selector": [
+  "desktop",
+  "mobile"
+ ],
+ "pdp-details": [
+  "desktop",
+  "mobile"
+ ],
+ "cross-sell": [
+  "desktop",
+  "mobile"
+ ],
+ "cart-drawer": [
+  "desktop",
+  "mobile"
+ ],
+ "cart-page": [
+  "desktop",
+  "mobile"
+ ]
+}

@@ -1950,5 +1950,33 @@
    "razorpay magic checkout",
    "emerge digital"
   ]
+ },
+ "twelvth-edit": {
+  "name": "Twelvth Edit",
+  "url": "https://twelvthedit.com/",
+  "country": "India",
+  "region": "India",
+  "category": "Fashion / streetwear & loungewear (incl. custom pet tees)",
+  "agency": "Emerge Digital",
+  "agency_source": "https://emergedigital.co/portfolio/elevated-streetwear-ecommerce-website-creation-for-twelvthedit-minimal-ui-ux/",
+  "platform": "Shopify",
+  "added": "2026-12-05",
+  "why": "Indian streetwear / loungewear label (since 1993, relaunched as small 'drops'), INR pricing, ~145 products. Emerge Digital's case study describes an editorial, culture-led Shopify build: drop-based structure, simplified Men / Women / Archives navigation, minimal black-and-white UI and music/travel/food storytelling (Lookbooks, Playlists). Stand-out pieces for a live-animal store: the 'Pet Edit' - custom hoodies and tees embroidered with your own pet's photo - with a PDP photo-upload configurator (image guidelines, scene picker), a Pet Edit mega-menu with 1/2/3-pet tiers, an interactive size-fit scale, a cart drawer with a 'You May Also Like' rail, and a drop-themed newsletter popup. Missing: announcement bar, reviews, sticky add-to-cart, delivery check (none exist on the live store).",
+  "tags": [
+   "streetwear",
+   "loungewear",
+   "fashion",
+   "drops",
+   "editorial",
+   "pet edit",
+   "custom pet products",
+   "personalisation",
+   "photo upload",
+   "mega-menu with images",
+   "cart upsell rail",
+   "newsletter popup",
+   "emerge digital",
+   "inr"
+  ]
  }
 }
