@@ -1978,5 +1978,35 @@
    "emerge digital",
    "inr"
   ]
+ },
+ "adam-leaves": {
+  "name": "Adam Leaves",
+  "url": "https://adamleaves.com/",
+  "country": "India",
+  "region": "India",
+  "category": "Fashion / sustainable hemp, linen & eco-printed clothing",
+  "agency": "Emerge Digital",
+  "agency_source": "https://emergedigital.co/portfolio/adam-leaves-shopify-development-for-a-minimalist-sustainable-fashion-brand/",
+  "platform": "Shopify",
+  "added": "2026-12-06",
+  "why": "Mumbai sustainable-fashion label (hemp-cotton, linen-blend, silk and cotton, botanically printed with real flowers and leaves), INR pricing, ~117 products incl. fabric by the metre. Emerge Digital's case study describes a from-scratch Shopify build: minimalist UI with lots of white space, intuitive product grouping and customisation options (Minimog OS 2.0 theme). Stand-out pieces for a live-animal store: proof-led PDP ('Show me the proof' box with a government lab-test report number, an 'Every material, and how we know' spec table, a per-product FAQ), made-to-measure note + size-guide drawer with CM/IN toggle, shipping cost/threshold line right under the price, 'Made to order... dispatched in 5-10 business days' above Add to cart, a sticky variant + Add to cart bar on desktop and mobile, a shoppable hotspot 'shop the look' image, Shop by Fabric tiles with item counts, process-steps and journal sections. Missing: reviews (Judge.me widget shows 'Be the first to write a review'), pincode delivery check, subscribe & save, free gift, quiz, bundle builder.",
+  "tags": [
+   "sustainable fashion",
+   "hemp",
+   "linen",
+   "eco-printed",
+   "made in mumbai",
+   "made to measure",
+   "fashion",
+   "proof / lab test",
+   "spec table",
+   "size guide",
+   "sticky add to cart",
+   "shop the look",
+   "product faq",
+   "emerge digital",
+   "inr",
+   "minimog theme"
+  ]
  }
 }
