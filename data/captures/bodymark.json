@@ -1,0 +1,62 @@
+{
+ "hero": [
+  "desktop",
+  "mobile"
+ ],
+ "announcement-bar": [
+  "desktop",
+  "mobile"
+ ],
+ "header": [
+  "desktop",
+  "mobile"
+ ],
+ "mega-menu": [
+  "desktop"
+ ],
+ "mobile-nav": [
+  "mobile"
+ ],
+ "product-card": [
+  "desktop",
+  "mobile"
+ ],
+ "footer": [
+  "desktop",
+  "mobile"
+ ],
+ "search": [
+  "desktop"
+ ],
+ "search-results": [
+  "desktop",
+  "mobile"
+ ],
+ "_collection": "https://bodymark.in/collections/bottom-wear",
+ "collection": [
+  "desktop",
+  "mobile"
+ ],
+ "_pdp": "https://bodymark.in/products/mens-navy-elasticated-joggers",
+ "pdp": [
+  "desktop",
+  "mobile"
+ ],
+ "variant-selector": [
+  "desktop",
+  "mobile"
+ ],
+ "pdp-details": [
+  "desktop",
+  "mobile"
+ ],
+ "cart-page": [
+  "desktop",
+  "mobile"
+ ],
+ "checkout": [
+  "desktop",
+  "mobile"
+ ],
+ "_checkout": "https://bodymark.in/checkouts/cn/hWNKdyLdWJgcp3q1WHUETtyc/en-in"
+}
