@@ -2036,5 +2036,33 @@
       "inr",
       "broadcast theme"
     ]
+  },
+  "magic-needles": {
+    "name": "Magic Needles",
+    "url": "https://magicneedles.in/",
+    "country": "India",
+    "region": "India",
+    "category": "Crafts / yarn, crochet & knitting kits",
+    "agency": "Emerge Digital",
+    "agency_source": "https://emergedigital.co/portfolio/ecommerce-yarn-brand-website-case-study/",
+    "platform": "Shopify",
+    "added": "2026-12-26",
+    "why": "Indian yarn, crochet and knitting D2C brand (Hobby Store kits, yarns, tools and handmade apparel, INR pricing) rebuilt on Shopify by Emerge Digital. Stand-out conversion patterns for a live-fish store: PDP 'Estimated Delivery' pincode checker that shows a saved India PIN with Edit plus 'Shipping Worldwide' details; empty search that opens with Popular Searches chips and Recommended Collections with photos; product cards with wishlist, quick-add and quick-view icons plus colour-option thumbnails ('View 3 Options'); cart free-shipping progress bar ('Spend ₹749 more to enjoy FREE Shipping in India'); 'What's included' pill chips on the kit PDP; skill-requirement meter; Judge.me reviews with photo and verified badges; and a split homepage hero pairing a product banner with four category tiles. Missing: slide-out cart drawer (cart icon goes to /cart), sticky add-to-cart (mobile bottom bar is site navigation, not ATC), announcement bar on mobile (top social strip is desktop-only), subscribe & save, free gift, quiz, bundle builder.",
+    "tags": [
+      "yarn",
+      "crochet",
+      "knitting",
+      "hobby kits",
+      "pincode delivery",
+      "popular searches",
+      "quick view",
+      "colour swatches",
+      "free shipping bar",
+      "whats included",
+      "judge.me",
+      "workshops",
+      "emerge digital",
+      "inr"
+    ]
   }
 }
